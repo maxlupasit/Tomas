@@ -1,0 +1,286 @@
+/* ОБЩИЕ СТИЛИ */
+* {
+  box-sizing: border-box;
+}
+body::-webkit-scrollbar {
+  display: none;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  /* background: #f2f3f5; */
+}
+
+button {
+  font-family: inherit;
+}
+
+.app {
+  min-height: 100vh;
+}
+.app.theme-light {
+  background: #f5f5f5;
+  color: #222;
+  transition: all 0.3s;
+}
+.app.theme-dark {
+  background: #181818;
+  color: #f5f5f5;
+  transition: all 0.3s;
+}
+
+/* HEADER */
+.header {
+  text-align: center;
+  padding: 40px 20px;
+}
+.header.theme-light {
+  background: #f5f5f5;
+  color: #950740;
+}
+.header.theme-dark {
+  background: #1a1a1d;
+  color: #950740;
+}
+
+.header h1 {
+  margin: 0 0 10px;
+  font-size: 32px;
+  text-shadow: 1px 2px 2px #9ca3af;
+}
+
+.header p {
+  margin: 0;
+  color: #7c828b;
+}
+.navigation {
+  width: 600px;
+  margin: 20px auto 0;
+  display: flex;
+  justify-content: space-between;
+}
+.nav-link {
+  text-decoration: none;
+  font-size: 20px;
+}
+.nav-link.theme-dark {
+  color: #f5f5f5;
+}
+.nav-link.theme-light {
+  color: #222;
+}
+
+
+/* MAIN */
+main {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* PROFILE */
+.profile-card {
+  background: white;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.avatar {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  background: #ffffff;
+  color: white;
+  border-radius: 50%;
+  font-size: 24px;
+  font-weight: bold;
+}
+.profile-avatar {
+  width: 55px;
+}
+.profile-info h2 {
+  margin: 0 0 5px;
+}
+
+.profile-info p {
+  margin: 0;
+  color: #6b7280;
+}
+
+.post-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 25px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+.post-form input,
+.post-form textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+  font-family: inherit;
+}
+.post-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+.post-form input:focus,
+.post-form textarea:focus {
+  border-color: #1a1a1d;
+}
+.post-form button {
+  align-self: flex-end;
+  border: none;
+  border-radius: 10px;
+  background: #1a1a1d;
+  color: white;
+  padding: 11px 20px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.post-form button:hover {
+  background: #374151;
+}
+.avatar-placeholder {
+  color: black;
+  text-align: center;
+}
+
+/* POST */
+.post {
+  padding: 25px 20px;
+  border-bottom: 1px solid #e5e7eb;
+  background: white;
+  border-radius: 30px;
+  margin-bottom: 30px;
+}
+
+.post:last-child {
+  border-bottom: none;
+}
+
+.post h2 {
+  margin: 0 0 12px;
+  font-size: 22px;
+}
+
+.post-text {
+  margin: 0 0 10px;
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+.post-author {
+  margin: 0;
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+/* ACTIONS */
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.actions button {
+  border: none;
+  background: #f3f4f6;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.actions button:hover {
+  background: #e5e7eb;
+  transform: translateY(-2px);
+}
+
+.actions button:active {
+  transform: translateY(0);
+}
+
+/* ПРОГНОЗ ПОГОДЫ */
+.weather {
+  max-width: 600px;
+  margin: 24px auto;
+  padding: 24px;
+  border: 1px solid #ddd;
+  border-radius: 16px;
+  background-color: #fff;
+  color: #222;
+}
+.weather-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.weather-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 12px;
+}
+.weather-form button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #2864dc;
+  color: white;
+  cursor: pointer;
+  font: inherit;
+}
+.weather-details {
+  padding: 12px;
+  border-radius: 10px;
+  background: #f1f4f8;
+}
+.weather-error {
+  color: #c62828;
+}
+
+
+/* КУРС ВАЛЮТ */
+.currency {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 20px;
+}
+.currency-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.currency-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+.currency-item h3,
+.currency-item p {
+  margin: 5px 0;
+}
+.currency-item strong {
+  font-size: 20px;
+}
